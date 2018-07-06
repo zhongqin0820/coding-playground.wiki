@@ -1,5 +1,0 @@
-# go
-
-# python 
-
-# typescript
