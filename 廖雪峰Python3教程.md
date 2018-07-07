@@ -6,6 +6,6 @@
 [区别分析](https://www.cnblogs.com/yunquan/p/6950685.html)
 
 # 模块
-为了避免模块名冲突，Python又引入了按目录来组织模块的方法，称为包（Package）
+为了避免模块名冲突，Python又引入了按目录来组织模块的方法，称为包（Package）。引入了包以后，只要顶层的包名不与别人冲突，那所有模块都不会与别人冲突。
 
 [Built-in Functions](https://docs.python.org/3/library/functions.html)
