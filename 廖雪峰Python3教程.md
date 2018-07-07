@@ -4,3 +4,7 @@
 前者将输入处理成字符串，后者按照格式化输入
 
 [区别分析](https://www.cnblogs.com/yunquan/p/6950685.html)
+
+# 模块
+为了避免模块名冲突，Python又引入了按目录来组织模块的方法，称为包（Package）
+[Built-in Functions](https://docs.python.org/3/library/functions.html)
