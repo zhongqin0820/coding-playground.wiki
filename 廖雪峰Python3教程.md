@@ -1,4 +1,14 @@
 [教程地址](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000)
+# 配置
+## pip换豆瓣源
+在用户根目录下,创建一个名为`.pip`的目录,进入`.pip`目录后创建一个`pip.conf`的文件,输入:
+```text
+[global]
+index-url = https://pypi.douban.com/simple
+[install]
+trusted-host=pypi.douban.com
+```
+
 # 基础
 ## raw_input()与input()
 前者将输入处理成字符串，后者按照格式化输入
