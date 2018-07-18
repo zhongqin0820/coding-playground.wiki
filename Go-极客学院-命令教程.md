@@ -62,3 +62,19 @@ godoc -http=:6060
 
 ## go list
 列出指定的代码包的信息.作为参数的代码包必须是完整的代码包。
+
+## go fix与go tool fix
+### go fix
+把指定代码包的所有Go语言源码文件中的旧版本代码修正为新版本的代码。
+
+### go tool fix
+go fix其实是命令go tool fix的简单封装。
+
+go fix命令本身不接受任何标记，它会把加入的所有标记都原样传递给go tool fix命令。
+
+## go vet与go tool vet
+### go vet
+用于检查Go语言源码中静态错误的简单工具。
+
+### go tool vet
+go vet命令是go tool vet命令的简单封装。
