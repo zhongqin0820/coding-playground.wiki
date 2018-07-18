@@ -10,6 +10,9 @@ trusted-host=pypi.douban.com
 ```
 
 # 基础
+## and 和 or
+python 中使用`and`和`or`表示逻辑与和逻辑或;使用`xor`表示异或
+
 ## raw_input()与input()
 前者将输入处理成字符串，后者按照格式化输入
 
