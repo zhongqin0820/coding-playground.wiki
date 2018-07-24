@@ -69,3 +69,5 @@ vi ~/.bashrc # 找到命令对应的alias，有则取消注释，没有则添加
 
 ## 使用nohup后台运行程序
 `nohup python xxx.py 2>&1 1>log &`
+
+更进一步的内容，可以参考[此文](https://www.jianshu.com/p/86adb6d5347b)
