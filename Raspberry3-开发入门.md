@@ -63,3 +63,6 @@ vi ~/.bashrc # 找到命令对应的alias，有则取消注释，没有则添加
 
 ## pip换源
 可以参考[这篇文章](https://blog.csdn.net/heimu24/article/details/79284526)
+
+## 使用总线读取io数据设置
+在config.txt增加一行：`dtoverlay=w1-gpio`
