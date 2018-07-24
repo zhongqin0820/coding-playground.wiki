@@ -66,3 +66,6 @@ vi ~/.bashrc # 找到命令对应的alias，有则取消注释，没有则添加
 
 ## 使用总线读取io数据设置
 在config.txt增加一行：`dtoverlay=w1-gpio`
+
+## 使用nohup后台运行程序
+`nohup python xxx.py 2>&1 1>log &`
