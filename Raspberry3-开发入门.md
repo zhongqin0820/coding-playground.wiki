@@ -33,3 +33,13 @@ sudo apt-get upgrade       #更新已安装的包
 使用c代码进行实验时，需要注意编译时根据头文件引用加上库依赖
 
 注意接线的引脚，最好先接地线，最后拔地线
+# 其它问题
+## 解决命令别名不存在问题
+`-bash: ll: command not found`
+```shell
+vi ~/.bashrc # 找到命令对应的alias，有则取消注释，没有则添加alias
+```
+
+## 扩展存储空间
+可以参考[此文](https://www.jianshu.com/p/6588f935d41c)，解决`fatal: write error: No space left on device`问题
+但是似乎只需要在`raspi-config`中`enable Expand FileSystem`即可。
