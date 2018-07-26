@@ -49,6 +49,8 @@
 [justjavac / awesome-wechat-weapp](https://github.com/justjavac/awesome-wechat-weapp)
 
 # 机器学习
+[scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions)
+
 ## 深度学习
 [Learn_Deep_Learning_in_6_Weeks](https://github.com/llSourcell/Learn_Deep_Learning_in_6_Weeks)
 
