@@ -5,3 +5,16 @@
 对于多项目的组织,使用软链接!
 
 `ln -s /project/directory /gopath/src/project-director`
+
+# 关于go test
+**主要是可以使用`-run regexp`来指定想要测试的函数!!!**
+```shell
+go help testflag
+
+#这里我介绍几个我们常用的参数：
+
+#-bench regexp 执行相应的 benchmarks，例如 -bench=.
+#-cover 开启测试覆盖率
+#-run regexp 只运行 regexp 匹配的函数，例如 -run=Array 那么就执行包含有 Array 开头的函数
+#-v 显示测试的详细命令
+```
