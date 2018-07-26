@@ -24,3 +24,11 @@ dep是go语言依赖管理工具，对于空的项目使用 `dep init` 初始化
 - `Gopkg.toml`
 - `Gopkg.lock`
 - `vendor/` 
+
+我们可以使用 `dep ensure -add github.com/pkg/errors` 添加依赖，运行之后，其会在 toml 文件中添加如下锁：
+
+```toml
+[[constraint]]
+  name = "github.com/pkg/errors"
+  version = "0.8.0"
+```
