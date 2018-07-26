@@ -18,3 +18,9 @@ go help testflag
 #-run regexp 只运行 regexp 匹配的函数，例如 -run=Array 那么就执行包含有 Array 开头的函数
 #-v 显示测试的详细命令
 ```
+
+# dep
+dep是go语言依赖管理工具，对于空的项目使用 `dep init` 初始化依赖配置，其会生成**三个文件(夹)**:
+- `Gopkg.toml`
+- `Gopkg.lock`
+- `vendor/` 
