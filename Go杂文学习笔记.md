@@ -17,6 +17,9 @@ go help testflag
 #-cover 开启测试覆盖率
 #-run regexp 只运行 regexp 匹配的函数，例如 -run=Array 那么就执行包含有 Array 开头的函数
 #-v 显示测试的详细命令
+
+#需要在go test 后面再指定我们需要测试的test.go 文件和 它的源文件
+go test -v xxx.go xxx_test.go
 ```
 
 # dep
