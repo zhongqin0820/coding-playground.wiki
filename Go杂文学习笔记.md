@@ -35,3 +35,5 @@ dep是go语言依赖管理工具，对于空的项目使用 `dep init` 初始化
   name = "github.com/pkg/errors"
   version = "0.8.0"
 ```
+
+**目前市场上常用的包管理工具主要有godep、glide、dep**
