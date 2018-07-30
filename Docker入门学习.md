@@ -2,7 +2,9 @@
 20180730
 
 # 参考资料
-[菜鸟教程：Docker 容器使用](http://www.runoob.com/docker/docker-tutorial.html)
+[菜鸟教程：Docker 容器使用](http://www.runoob.com/docker/docker-tutorial.html)：了解Docker的基础概念等
+
+[Docker学习笔记---Dockerfile](https://studygolang.com/articles/10748)：对Dockerfile的书写进行指导
 
 # 基础概念
 - 镜像（images）：相当于系统镜像，`镜像ID`为唯一标识
@@ -25,7 +27,7 @@
 -i # 交互式方式运行容器
 -t # 在新容器内指定一个伪终端或终端，通常是/bin/bash
 -P # 大写的P是随机指定端口(可以使用docker port 容器ID/名)来查看具体映射到了哪里
--p # 小写的p则是自定义端口映射(需要知道`容器运行应用的端口号:宿主机的端口号`)
+-p # 小写的p则是自定义端口映射(需要知道`宿主机的端口号:容器运行应用的端口号`，前面的一个是宿主机的，运行失败可能是端口冲突)
 --name # 标识命名容器
 ```
 
