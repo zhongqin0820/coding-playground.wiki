@@ -2,9 +2,15 @@
 20180730
 
 # 参考资料
+## Docker
 [菜鸟教程：Docker 容器使用](http://www.runoob.com/docker/docker-tutorial.html)：了解Docker的基础概念等
 
+## Dockerfile
 [Docker学习笔记---Dockerfile](https://studygolang.com/articles/10748)：对Dockerfile的书写进行指导
+
+[Dockerfile编写技巧分享](https://blog.csdn.net/xts_huangxin/article/details/51585612)
+
+[调试 Dockerfile](https://blog.csdn.net/cloudman6/article/details/72049313)
 
 # 基础概念
 - 镜像（images）：相当于系统镜像，`镜像ID`为唯一标识
