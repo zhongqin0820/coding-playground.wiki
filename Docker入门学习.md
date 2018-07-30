@@ -36,9 +36,16 @@
 
 `docker rm 容器ID/名`：**删除容器时，容器必须是停止状态**
 
+## 镜像相关命令
+`docker rmi 镜像ID/名`：删除镜像
+
+`docker history 镜像ID/名`：列出镜像构建的提交信息
+
 ## 查看命令
 `docker images `：列出当前宿主机上的所有镜像
 
 `docker ps`：列出正在运行的容器（使用`-a `查看所有的容器，包括已经停止的）
 
 `docker port `：查看指定 （ID或者名字）容器的某个确定端口映射到宿主机的端口号。
+
+`docker info`：显示 Docker 系统信息（宿主机），包括镜像和容器数
