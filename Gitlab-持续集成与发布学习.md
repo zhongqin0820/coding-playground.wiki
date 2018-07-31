@@ -3,9 +3,17 @@
 
 # 参考资料
 - [CSDN总结：Gitlab CI/CD](https://blog.csdn.net/u010511236/article/details/79360140)
-- [官方:yaml文件书写README](https://docs.gitlab.com/ee/ci/yaml/README.html)
+- [官方:yaml文件书写README](https://docs.gitlab.com/ee/ci/yaml/README.html)：★★★★★
 - [官方:Executors 执行载体README](https://docs.gitlab.com/runner/executors/README.html)
 
+# 基础概念
+通过在项目的根目录放置.gitlab-ci.yml文件来触发pipline，文件书写遵循yml语法
+
+- .gitlab-ci.yml：配置文件
+- stage：阶段，按照定义的先后顺序执行
+- job：在jobs中指定对应的stage，在其下定义script字段定义对应的脚本
+- script：其中定义执行脚本命令
+- 其他...
 
 # 与Heroku关联
 可以参考[这篇配置](https://www.jianshu.com/p/e5dc2807200d)
