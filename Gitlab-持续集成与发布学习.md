@@ -33,5 +33,8 @@
   ensure = false # dep ensure
 ```
 
+## Heroku部署调试
+可以使用`heroku logs --tail`查看详细的build log
+
 # 结束语
 感觉对于`git`，我依旧只会`git clone `与 `git push `...
