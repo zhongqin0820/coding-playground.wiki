@@ -38,3 +38,5 @@
 
 # 结束语
 感觉对于`git`，我依旧只会`git clone `与 `git push `...
+
+Git使用提升：[Here are all the Git commands I used last week, and what they do.](https://medium.freecodecamp.org/git-cheat-sheet-and-best-practices-c6ce5321f52)
