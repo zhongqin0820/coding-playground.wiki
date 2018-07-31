@@ -36,7 +36,36 @@
 ## Heroku部署调试
 可以使用`heroku logs --tail`查看详细的build log
 
-# 结束语
+# 关于Git的使用
 感觉对于`git`，我依旧只会`git clone `与 `git push `...
 
 Git使用提升：[Here are all the Git commands I used last week, and what they do.](https://medium.freecodecamp.org/git-cheat-sheet-and-best-practices-c6ce5321f52)
+
+## 对修改进行操作
+```shell
+# 合并当前分支与对象分支branch
+git merge <branch> 
+# 查看修改状态
+git status
+git diff --stat
+
+# 根据Commits ID回退到某个提交
+git checkout <Commits ID>
+# 回退后的提交，需要加上-f
+git push -f origin master
+
+# 整合本地的细粒度提交（还未提交到远端仓库）
+git rebase -i HEAD~4
+# 需要对pop up 的提交信息做修改，使用fixup 忽略提交信息，只保持一个pickup提交信息
+# 使用--amend保持修改
+git commit --amend
+
+```
+
+## 对Release进行操作
+
+```shell
+git tag -a <tagName> -m "Info"
+# 推送所有本地标签到远端仓库
+git push origin --tags
+```
