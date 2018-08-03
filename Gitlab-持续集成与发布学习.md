@@ -69,3 +69,13 @@ git tag -a <tagName> -m "Info"
 # 推送所有本地标签到远端仓库
 git push origin --tags
 ```
+
+## `git diff`对内容进行比较
+```bash
+# 罗列出两个commit之间的文件变化情况
+git diff commit1 commit2 --stat
+# 比较两个commit之间的某个文件详细的修改情况
+git diff commit1 commit2 <filepath>
+# 比较两个commit之间的所有文件详细的修改情况
+git diff commit1 commit2
+```
