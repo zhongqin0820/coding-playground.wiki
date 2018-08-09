@@ -79,3 +79,9 @@ git diff commit1 commit2 <filepath>
 # 比较两个commit之间的所有文件详细的修改情况
 git diff commit1 commit2
 ```
+
+## git clone 
+```shell
+# 表示只克隆最近一次的提交记录，在只希望运行项目的时候很有用
+git clone --depth=1 repoLink
+```
