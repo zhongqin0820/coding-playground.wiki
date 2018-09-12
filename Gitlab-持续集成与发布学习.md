@@ -85,3 +85,8 @@ git diff commit1 commit2
 # 表示只克隆最近一次的提交记录，在只希望运行项目的时候很有用
 git clone --depth=1 repoLink
 ```
+
+## git pull
+遇到冲突文件是删除的状态，需要手动在本分支进行删除，否则`git add .`之后依旧保留文件...
+
+所以，遇到conflict的情况，一定要fix，不会自动删除。
