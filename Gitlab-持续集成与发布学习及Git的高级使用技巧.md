@@ -91,10 +91,11 @@ git clone --depth=1 repoLink
 
 所以，遇到conflict的情况，一定要fix，不会自动删除。
 
-## 使用 git submodules进行工作
+## 使用 git submodule进行工作
 - [Git-工具-子模块](https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E5%AD%90%E6%A8%A1%E5%9D%97)
+
 ### 克隆含有子模块的项目
-- 默认会包含该子模块目录,但其中还没有文件,必须使用**`git submodules init`以及`git submodules update`**拉取代码.
+- 默认会包含该子模块目录,但其中还没有文件,必须使用`git submodule init`以及`git submodule update`拉取代码.
 
 - 或者,在`git clone`时使用`--recursive`选项.
 
